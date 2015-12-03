@@ -9,7 +9,7 @@ let nc = NSNotificationCenter.defaultCenter()`
 nc.postNotificationName("UpdateModel", object: nil)`
 ```
 
-Note: it is preferable, for type safety, to define your notification names as static strings that belong to a class or struct or other global form so that you don't make a typo and introduce bugs.
+Note: it is preferable, for type safety, to define your notification names as static strings that belong to a class or struct or other global form so that you don't make a typo and introduce bugs. `Check out the accompanying source for an example.`
 
 To register to catch a notification being posted, use this:
 
